@@ -6,6 +6,7 @@ This document outlines the design goals of the language. It's important to under
 - **Watertight logic** - every possible case should be handled and acted upon.
 - **Fast iteration** - support rapid iteration times through a REPL and quick compile times.
 - **Write less code** - more code provides more surface area for bugs. The language should be succinct and readable.
+- **Integrated Ecosystem** - built in tools including a package manager, code formatter, test runner, and documentation system.
 
 # Non-goals
 - Performance.
