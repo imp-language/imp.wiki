@@ -1,1 +1,1 @@
-Welcome to the imp wiki!
+If you're interested in contributing, see [Contributing] to get started.
